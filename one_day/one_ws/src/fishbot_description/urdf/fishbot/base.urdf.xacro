@@ -32,7 +32,7 @@
           <color rgba="1.0 1.0 1.0 0.5" />
         </material>
       </collision>
-      <xacro:cylinder_interia m="1.0" r="${radius}" h="${length}" />
+      <xacro:cylinder_inertia m="1.0" r="${radius}" h="${length}" />
     </link>
 
     <joint name="base_joint" type="fixed">
