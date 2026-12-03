@@ -1,0 +1,9 @@
+{
+    "cmake.sourceDirectory": "/home/lxx/study_robot/one_day/one_ws/src/fishbot_description",
+    "files.associations": {
+        "*.xacro": "xml"
+    },
+    "[xml]": {
+        "editor.defaultFormatter": "redhat.vscode-xml"
+    }
+}
