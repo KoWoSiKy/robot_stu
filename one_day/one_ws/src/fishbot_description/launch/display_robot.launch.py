@@ -14,7 +14,7 @@ def generate_launch_description():
     # 声明一个rviz配置文件路径参数，
     # 通过文件路径，获取内容，并转换成参数值对象，以供传入 robot_state_publisher 节点
     robot_description = launch_ros.parameter_descriptions.ParameterValue(
-    launch.substitutions.Command(['cat ',launch.substitutions.LaunchConfiguration('model')]),value_type=str)
+    launch.substitutions.Command(['xacro ',launch.substitutions.LaunchConfiguration('model')]),value_type=str)
     # 状态发布节点
     robot_state_publisher_node = launch_ros.actions.Node(
         package='robot_state_publisher',
