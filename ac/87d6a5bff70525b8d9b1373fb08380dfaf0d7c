@@ -1,0 +1,16 @@
+one_day/one_ws/src/fishbot_description/launch/display_robot.launch.py
+  h_30a5abeacdca20 17
+one_day/one_ws/src/fishbot_description/urdf/first_robot.urdf.xacro
+  h_30a5abeacdca20 26,59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "ac87d6a5bff70525b8d9b1373fb08380dfaf0d7c",
+  "prompts": {},
+  "humans": {
+    "h_30a5abeacdca20": {
+      "author": "lixiaoxiaotrip <l.xiaoxiao@trip.com>"
+    }
+  }
+}
