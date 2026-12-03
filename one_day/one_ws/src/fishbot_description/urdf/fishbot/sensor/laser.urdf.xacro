@@ -38,7 +38,7 @@
         <joint name="laser_joint" type="fixed">
             <parent link="laser_cylinder_link" />
             <child link="laser_link" />
-            <origin xyz="${xyz}" />
+            <origin xyz="0 0 0.05" />
         </joint>
     </xacro:macro>
 </robot>
