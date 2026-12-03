@@ -4,7 +4,7 @@
     <!-- 传感器组件 -->
     <xacro:include filename="$(find fishbot_description)/urdf/fishbot/sensor/laser.urdf.xacro" />
     <xacro:include filename="$(find fishbot_description)/urdf/fishbot/sensor/imu.urdf.xacro" />
-    <xacro:include filename="$(find fishbot_description)/urdf/fishbot/sensor/ camera.urdf.xacro" />
+    <xacro:include filename="$(find fishbot_description)/urdf/fishbot/sensor/camera.urdf.xacro" />
     <xacro:base_xacro length="0.12" radius="0.1" />
     <!-- 传感器 -->
     <xacro:laser_xacro xyz="0 0 0.1" />
