@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:macro name="camera_xacro" params='xyz'>
+        <!-- 相机模块 -->
+        <link name="camera_link">
+        <!-- 外观 -->
+            <visual>
+            <!--  自身的旋转方向以 -->
+                <origin xyz="0 0 0" rpy="0 0 0" />
+                <!-- 几何形状 -->
+                <geometry>
+                    <box size="0.02 0.10 0.02" />
+                </geometry>
+                <!-- 材质 -->
+                <material name="camera_material">
+                    <color rgba="0.0 1.0 0.0 1.8" />
+                </material>
+            </visual>
+        </link>
+        <joint name="camera_joint" type="fixed">
+            <parent link="base_link" />
+            <child link="camera_link" />
+            <origin xyz="${xyz}" />
+        </joint>
+    </xacro:macro>
+</robot>
