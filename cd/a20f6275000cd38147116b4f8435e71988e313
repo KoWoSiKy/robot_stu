@@ -1,0 +1,18 @@
+one_day/one_ws/src/fishbot_description/urdf/fishbot/fishbot.urdf.xacro
+  h_30a5abeacdca20 13-20
+one_day/one_ws/src/fishbot_description/urdf/fishbot/actuator/caster.urdf.xacro
+  h_30a5abeacdca20 1-23
+one_day/one_ws/src/fishbot_description/urdf/fishbot/actuator/wheel.urdf.xacro
+  h_30a5abeacdca20 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "cda20f6275000cd38147116b4f8435e71988e313",
+  "prompts": {},
+  "humans": {
+    "h_30a5abeacdca20": {
+      "author": "lixiaoxiaotrip <l.xiaoxiao@trip.com>"
+    }
+  }
+}
