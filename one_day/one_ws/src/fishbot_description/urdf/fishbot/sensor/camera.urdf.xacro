@@ -12,10 +12,20 @@
                     <box size="0.02 0.10 0.02" />
                 </geometry>
                 <!-- 材质 -->
-                <material name="camera_material">
+                <material name="black">
                     <color rgba="0.0 1.0 0.0 1.8" />
                 </material>
             </visual>
+            <!-- 碰撞描述 -->
+            <collision>
+                <origin xyz="0 0 0" rpy="0 0 0" />
+                <geometry>
+                    <box size="0.02 0.10 0.02" />
+                </geometry>
+                <material name="black">
+                    <color rgba="0.0 1.0 0.0 1.8" />
+                </material>
+            </collision>
         </link>
         <joint name="camera_joint" type="fixed">
             <parent link="base_link" />

@@ -12,7 +12,7 @@
         <orgin xyz="0 0 0" rpy="0 0 0" />
         <!-- 几何形状 -->
         <geometry>
-          <!-- 圆柱形 radius半径 0.1M 高度 length 0.12m -->
+          <!-- 圆柱形 radius半径 length 高度 -->
           <cylinder radius="${radius}" length="${length}" />
         </geometry>
 
@@ -21,6 +21,16 @@
           <color rgba="1.0 1.0 1.0 0.5" />
         </material>
       </visual>
+      <!-- 部件的碰撞描述 -->
+      <collision>
+        <origin xyz="0 0 0" rpy="0 0 0" />
+        <geometry>
+          <cylinder radius="${radius}" length="${length}" />
+        </geometry>
+        <material name="white">
+          <color rgba="1.0 1.0 1.0 0.5" />
+        </material>
+      </collision>
     </link>
 
     <joint name="base_joint" type="fixed">
