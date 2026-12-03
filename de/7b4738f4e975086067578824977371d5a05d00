@@ -1,0 +1,16 @@
+one_day/one_ws/src/fishbot_description/urdf/fishbot/base.urdf.xacro
+  h_30a5abeacdca20 34
+one_day/one_ws/src/fishbot_description/urdf/fishbot/common.urdf.xacro
+  h_30a5abeacdca20 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "de7b4738f4e975086067578824977371d5a05d00",
+  "prompts": {},
+  "humans": {
+    "h_30a5abeacdca20": {
+      "author": "lixiaoxiaotrip <l.xiaoxiao@trip.com>"
+    }
+  }
+}
