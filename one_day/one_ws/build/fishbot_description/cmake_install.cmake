@@ -1,8 +1,8 @@
-# Install script for directory: /home/lxx/study_robot/one_day/one_ws/src/fishbot_description
+# Install script for directory: /home/lxx/robot_stu/one_day/one_ws/src/fishbot_description
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/lxx/study_robot/one_day/one_ws/install/fishbot_description")
+  set(CMAKE_INSTALL_PREFIX "/home/lxx/robot_stu/one_day/one_ws/install/fishbot_description")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -44,18 +44,18 @@ endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE DIRECTORY FILES
-    "/home/lxx/study_robot/one_day/one_ws/src/fishbot_description/launch"
-    "/home/lxx/study_robot/one_day/one_ws/src/fishbot_description/urdf"
-    "/home/lxx/study_robot/one_day/one_ws/src/fishbot_description/config"
+    "/home/lxx/robot_stu/one_day/one_ws/src/fishbot_description/launch"
+    "/home/lxx/robot_stu/one_day/one_ws/src/fishbot_description/urdf"
+    "/home/lxx/robot_stu/one_day/one_ws/src/fishbot_description/config"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/fishbot_description")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/fishbot_description")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/fishbot_description")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/fishbot_description")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -63,7 +63,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description/environment" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/ament_prefix_path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description/environment" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/ament_prefix_path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -71,42 +71,42 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description/environment" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description/environment" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.bash")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.bash")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.sh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.zsh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.zsh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/package.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/package.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/packages/fishbot_description")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/packages/fishbot_description")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description/cmake" TYPE FILE FILES
-    "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_core/fishbot_descriptionConfig.cmake"
-    "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_core/fishbot_descriptionConfig-version.cmake"
+    "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_core/fishbot_descriptionConfig.cmake"
+    "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_core/fishbot_descriptionConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/study_robot/one_day/one_ws/src/fishbot_description/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fishbot_description" TYPE FILE FILES "/home/lxx/robot_stu/one_day/one_ws/src/fishbot_description/package.xml")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -117,5 +117,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

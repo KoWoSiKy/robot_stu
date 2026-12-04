@@ -98,13 +98,13 @@
 		{
 			"backtrace" : 9,
 			"isGenerated" : true,
-			"path" : "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/CMakeFiles/fishbot_description_uninstall",
+			"path" : "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/CMakeFiles/fishbot_description_uninstall",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/CMakeFiles/fishbot_description_uninstall.rule",
+			"path" : "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/CMakeFiles/fishbot_description_uninstall.rule",
 			"sourceGroupIndex" : 1
 		}
 	],

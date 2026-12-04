@@ -14,7 +14,7 @@
                 </geometry>
                 <!-- 材质 -->
                 <material name="black">
-                    <color rgba="0.0 1.0 0.0 1.8" />
+                    <color rgba="0.0 1.0 0.0 0.8" />
                 </material>
             </visual>
             <!-- 碰撞描述 -->
@@ -24,7 +24,7 @@
                     <box size="0.02 0.10 0.02" />
                 </geometry>
                 <material name="black">
-                    <color rgba="0.0 1.0 0.0 1.8" />
+                    <color rgba="0.0 1.0 0.0 0.8" />
                 </material>
             </collision>
             <xacro:box_inertia m="0.01" w="0.02" h="0.10" d="0.02" />

@@ -241,7 +241,7 @@
 			"destination" : "share/ament_index/resource_index/package_run_dependencies",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/fishbot_description"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/fishbot_description"
 			],
 			"type" : "file"
 		},
@@ -251,7 +251,7 @@
 			"destination" : "share/ament_index/resource_index/parent_prefix_path",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/fishbot_description"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/fishbot_description"
 			],
 			"type" : "file"
 		},
@@ -271,7 +271,7 @@
 			"destination" : "share/fishbot_description/environment",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/ament_prefix_path.dsv"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/ament_prefix_path.dsv"
 			],
 			"type" : "file"
 		},
@@ -291,7 +291,7 @@
 			"destination" : "share/fishbot_description/environment",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/path.dsv"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/path.dsv"
 			],
 			"type" : "file"
 		},
@@ -301,7 +301,7 @@
 			"destination" : "share/fishbot_description",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.bash"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.bash"
 			],
 			"type" : "file"
 		},
@@ -311,7 +311,7 @@
 			"destination" : "share/fishbot_description",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.sh"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.sh"
 			],
 			"type" : "file"
 		},
@@ -321,7 +321,7 @@
 			"destination" : "share/fishbot_description",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.zsh"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.zsh"
 			],
 			"type" : "file"
 		},
@@ -331,7 +331,7 @@
 			"destination" : "share/fishbot_description",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.dsv"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/local_setup.dsv"
 			],
 			"type" : "file"
 		},
@@ -341,7 +341,7 @@
 			"destination" : "share/fishbot_description",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/package.dsv"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_environment_hooks/package.dsv"
 			],
 			"type" : "file"
 		},
@@ -351,7 +351,7 @@
 			"destination" : "share/ament_index/resource_index/packages",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/packages/fishbot_description"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_index/share/ament_index/resource_index/packages/fishbot_description"
 			],
 			"type" : "file"
 		},
@@ -361,8 +361,8 @@
 			"destination" : "share/fishbot_description/cmake",
 			"paths" : 
 			[
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_core/fishbot_descriptionConfig.cmake",
-				"/home/lxx/study_robot/one_day/one_ws/build/fishbot_description/ament_cmake_core/fishbot_descriptionConfig-version.cmake"
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_core/fishbot_descriptionConfig.cmake",
+				"/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description/ament_cmake_core/fishbot_descriptionConfig-version.cmake"
 			],
 			"type" : "file"
 		},

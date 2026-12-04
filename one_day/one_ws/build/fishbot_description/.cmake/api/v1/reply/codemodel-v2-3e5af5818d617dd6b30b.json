@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-05772323acc50427a1db.json",
+					"jsonFile" : "directory-.-12a9fb178079932727cd.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.12"
@@ -42,7 +42,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "fishbot_description_uninstall::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-fishbot_description_uninstall-943d8017f5126d125201.json",
+					"jsonFile" : "target-fishbot_description_uninstall-87904564477df87e1a63.json",
 					"name" : "fishbot_description_uninstall",
 					"projectIndex" : 0
 				},
@@ -59,8 +59,8 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "/home/lxx/study_robot/one_day/one_ws/build/fishbot_description",
-		"source" : "/home/lxx/study_robot/one_day/one_ws/src/fishbot_description"
+		"build" : "/home/lxx/robot_stu/one_day/one_ws/build/fishbot_description",
+		"source" : "/home/lxx/robot_stu/one_day/one_ws/src/fishbot_description"
 	},
 	"version" : 
 	{

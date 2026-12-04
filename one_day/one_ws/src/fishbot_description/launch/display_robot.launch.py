@@ -6,7 +6,7 @@ import os
 def generate_launch_description():
     # 获取默认的 URDF 文件路径
     urdf_package_path = get_package_share_directory('fishbot_description')
-    default_urdf_file_path = os.path.join(urdf_package_path, 'urdf', 'first_robot.urdf')
+    default_urdf_file_path = os.path.join(urdf_package_path, 'urdf', 'fishbot', 'fishbot.urdf.xacro')
     # 声明一个urdf目录的参数，方便修改
     action_declare_arg_mode_path = launch.actions.DeclareLaunchArgument(name='model',default_value=str(default_urdf_file_path),description='加载的模型文件路径')
     # 获取rviz配置文件路径
